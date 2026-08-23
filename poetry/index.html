@@ -6,24 +6,16 @@
      not spell them out), marks the one nav link that targets the
      page being exported with aria-current (style.css underlines
      exactly that link), and writes the result into research-public.
-     Nav links stay alphabetized by label. The webring badge in the
-     footer is here rather than on one page: a ring is a property of the
-     site, not of a section. Edit here, then `publish site` to
-     regenerate every page. -->
+     Nav links stay alphabetized by label. The webring badge is NOT here:
+     it belongs to the About page alone, so its markup and its stylesheet
+     link ride in about.org. Edit here, then `publish site` to regenerate
+     every page. -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Poetry — Raymond Maung</title>
 <link rel="stylesheet" href="../style.72c251c0.css">
-<!-- The webring badge's look is served by the ring itself, under a name
-     that never changes, so editing embed.css in the philwebring repo and
-     publishing it restyles the badge here. Nothing about it is
-     duplicated in style.css. Cloudflare gives that file a four-hour
-     browser TTL, so a repeat visit can hold the old look that long; a
-     hard reload beats it. If the ring is ever unreachable the four links
-     still work, unstyled. -->
-<link rel="stylesheet" href="https://philwebring.org/embed.css">
 </head>
 <body>
 <header>
@@ -40,13 +32,5 @@
 <main>
 
 </main>
-<footer>
-<p class="philwebring">
-<a href="https://philwebring.org/prev.html?from=mm3ajtyu">&larr;</a>
-<a href="https://philwebring.org/">philwebring</a>
-<a href="https://philwebring.org/random.html?from=mm3ajtyu">random</a>
-<a href="https://philwebring.org/next.html?from=mm3ajtyu">&rarr;</a>
-</p>
-</footer>
 </body>
 </html>
